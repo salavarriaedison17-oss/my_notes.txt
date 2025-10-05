@@ -1,0 +1,26 @@
+# ---------------------------------------------------------
+# Tarea: Trabajo con Archivos de Texto
+# Autor: Edison Salavarría
+# Descripción:
+# Este programe un archivo de texto llamado 'my_notes.txt',
+# escribe tres notas personales sobre mi trabajo
+# ---------------------------------------------------------
+
+# --- ESCRITURA DE ARCHIVO DE TEXTO ---
+# Abrimos el archivo en modo escritura ('w')
+# Si el archivo no existe, se creará automáticamente.
+with open("my_notes.txt", "w") as file:
+    file.write("Trabajo como ayudante de melaminas desde las 6:00 a.m. hasta las 7:00 p.m.\n")
+    file.write("Me pagan quincenalmente y aprendo a cortar y ensamblar piezas de melamina.\n")
+    file.write("Disfruto aprender nuevas técnicas y mantener el taller organizado.\n")
+
+# --- LECTURA DE ARCHIVO DE TEXTO ---
+# Abrimos el archivo en modo lectura ('r')
+with open("my_notes.txt", "r") as file:
+    print("Contenido del archivo my_notes.txt:\n")
+    for linea in file:
+        # Mostramos cada línea leída en consola
+        print(linea.strip())  # .strip() elimina saltos de línea innecesarios
+
+# --- CIERRE DE ARCHIVO ---
+# No es necesario cerrarlo manualmente porque 'with' lo hace automáticamente
